@@ -1,0 +1,4 @@
+You would need python installed in your device and have:
+
+opencv-python
+colorama
