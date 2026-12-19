@@ -32,7 +32,7 @@ OpenCV
 
 Colorama
 
-Installation:
+INSTALLATION:
 
 1. Clone or download this repository.
 
@@ -40,7 +40,9 @@ Installation:
 
 pip install -r Requirements.txt
 
-3. Place your own badapple.mp4 in the same folder as badapple_terminal.py.
+3. create a file named badapple_terminal.py and add the code given inside it
+
+4. Place your own badapple.mp4 in the same folder as badapple_terminal.py.
 
  
 Run the following command:
