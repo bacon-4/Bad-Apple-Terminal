@@ -10,6 +10,7 @@ This project converts video frames into ASCII art and displays them in real time
 
 
 You can also do:
+
 Real-time ASCII animation
 
 Adjustable playback speed (FPS)
@@ -32,6 +33,7 @@ OpenCV
 Colorama
 
 Installation:
+
 1. Clone or download this repository.
 
 2. Install the required libraries:
@@ -42,6 +44,7 @@ pip install -r Requirements.txt
 
  
 Run the following command:
+
 python badapple_terminal.py
 
 The animation should start playing directly in your terminal.
